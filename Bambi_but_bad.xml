@@ -1,0 +1,8 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Bambi_but_bad.png">
+	<SubTexture name="idle0000" x="0" y="0" width="176" height="188" frameX="0" frameY="0" frameWidth="176" frameHeight="188" />
+	<SubTexture name="singRIGHT0000" x="186" y="0" width="204" height="160" frameX="0" frameY="0" frameWidth="204" frameHeight="160" />
+	<SubTexture name="singLEFT0000" x="400" y="0" width="159" height="183" frameX="0" frameY="0" frameWidth="159" frameHeight="183" />
+	<SubTexture name="singDOWN0000" x="569" y="0" width="138" height="154" frameX="0" frameY="0" frameWidth="138" frameHeight="154" />
+	<SubTexture name="singUP0000" x="717" y="0" width="156" height="163" frameX="0" frameY="0" frameWidth="156" frameHeight="163" />
+</TextureAtlas>
